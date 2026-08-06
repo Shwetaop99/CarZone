@@ -1,0 +1,839 @@
+
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#f5f7fa;
+    color:#1f2937;
+}
+
+
+.navbar{
+    background:transparent !important;
+    padding:22px 0;
+    box-shadow:none;
+    position:absolute;
+    top:0; left:0; right:0;
+    z-index:50;
+    transition:.4s ease;
+}
+
+.navbar.scrolled{
+    background:rgba(15,23,42,.92) !important;
+    backdrop-filter:blur(10px);
+    padding:14px 0;
+    box-shadow:0 5px 20px rgba(0,0,0,.18);
+    position:fixed;
+}
+
+.navbar-brand{
+    color:#ff6b00 !important;
+    font-size:34px;
+    font-weight:700;
+    letter-spacing:.01em;
+}
+
+.nav-link{
+    color:#e5e7eb !important;
+    margin-left:20px;
+    font-weight:500;
+    position:relative;
+    transition:.3s;
+}
+
+.nav-link::after{
+    content:"";
+    position:absolute;
+    left:0; bottom:-4px;
+    width:0%;
+    height:2px;
+    background:#ff6b00;
+    transition:.3s ease;
+}
+
+.nav-link:hover,
+.nav-link.active{
+    color:#ffffff !important;
+}
+
+.nav-link:hover::after,
+.nav-link.active::after{
+    width:100%;
+}
+
+
+
+.hero{
+
+    position:relative;
+
+    min-height:92vh;
+
+    display:flex;
+
+    align-items:center;
+
+    padding:160px 0 90px;
+
+    background:
+        linear-gradient(100deg, rgba(8,11,20,.92) 15%, rgba(8,11,20,.72) 45%, rgba(8,11,20,.35) 75%),
+        url('images/hero-car.png') center 65% / cover no-repeat;
+
+    overflow:hidden;
+
+}
+
+.hero::before{
+
+    content:"";
+
+    position:absolute;
+
+    inset:0;
+
+    background:radial-gradient(1200px 500px at 15% 30%, rgba(255,107,0,.10), transparent 60%);
+
+    pointer-events:none;
+
+}
+
+.hero-eyebrow{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    gap:10px;
+
+    color:#ff6b00;
+
+    font-size:13px;
+
+    font-weight:700;
+
+    letter-spacing:.18em;
+
+    text-transform:uppercase;
+
+    margin-bottom:22px;
+
+    opacity:0;
+
+    animation:fadeUp .7s ease forwards;
+
+}
+
+.hero-eyebrow::before{
+
+    content:"";
+
+    width:26px;
+
+    height:2px;
+
+    background:#ff6b00;
+
+}
+
+.hero h1{
+
+    font-size:64px;
+
+    font-weight:800;
+
+    color:#ffffff;
+
+    line-height:1.08;
+
+    opacity:0;
+
+    animation:fadeUp .8s ease forwards;
+
+    animation-delay:.12s;
+
+}
+
+.hero h1 span{
+
+    color:#ff6b00;
+
+    font-style:italic;
+
+    font-weight:700;
+
+}
+
+.hero p{
+
+    margin-top:22px;
+
+    font-size:20px;
+
+    color:#cbd5e1;
+
+    max-width:520px;
+
+    opacity:0;
+
+    animation:fadeUp .8s ease forwards;
+
+    animation-delay:.24s;
+
+}
+
+.hero-ctas{
+
+    display:flex;
+
+    flex-wrap:wrap;
+
+    gap:14px;
+
+    margin-top:36px;
+
+    opacity:0;
+
+    animation:fadeUp .8s ease forwards;
+
+    animation-delay:.36s;
+
+}
+
+.hero-ctas .btn{
+
+    border-radius:999px;
+
+    padding:14px 30px;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+.btn-hero-primary{
+
+    background:#ff6b00;
+
+    color:white;
+
+    border:none;
+
+}
+
+.btn-hero-primary:hover{
+
+    background:#e05e00;
+
+    transform:translateY(-3px);
+
+    box-shadow:0 12px 25px rgba(255,107,0,.35);
+
+    color:white;
+
+}
+
+.btn-hero-outline{
+
+    background:transparent;
+
+    color:white;
+
+    border:1.5px solid rgba(255,255,255,.55);
+
+}
+
+.btn-hero-outline:hover{
+
+    background:rgba(255,255,255,.12);
+
+    border-color:white;
+
+    transform:translateY(-3px);
+
+    color:white;
+
+}
+
+@keyframes fadeUp{
+
+from{
+
+opacity:0;
+
+transform:translateY(26px);
+
+}
+
+to{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+}
+
+
+
+.input-group{
+
+    margin-top:35px;
+
+    max-width:560px;
+
+    opacity:0;
+
+    animation:fadeUp .8s ease forwards;
+
+    animation-delay:.48s;
+
+    box-shadow:0 20px 45px rgba(0,0,0,.35);
+
+    border-radius:14px;
+
+    overflow:hidden;
+
+}
+
+.form-control{
+
+    border:none;
+
+    background:rgba(255,255,255,.95);
+
+    border-radius:0;
+
+    padding:18px 20px;
+
+    color:#111827;
+
+    font-size:15px;
+
+}
+
+.form-control:focus{
+
+    background:white;
+
+    box-shadow:none;
+
+    outline:none;
+
+}
+
+.form-control::placeholder{
+
+    color:#94a3b8;
+
+}
+
+.btn-warning{
+
+    background:#2563eb;
+
+    color:white;
+
+    border:none;
+
+    border-radius:0;
+
+    font-weight:600;
+
+    padding:0 28px;
+
+    transition:.3s;
+
+}
+
+.btn-warning:hover{
+
+    background:#1d4ed8;
+
+}
+
+
+
+.reveal{
+
+    opacity:0;
+
+    transform:translateY(34px);
+
+    transition:opacity .7s ease, transform .7s ease;
+
+}
+
+.reveal.in-view{
+
+    opacity:1;
+
+    transform:translateY(0);
+
+}
+
+
+.section-title{
+
+    color:#111827;
+
+    font-size:40px;
+
+    font-weight:700;
+
+    position:relative;
+
+    padding-bottom:16px;
+
+}
+
+.section-title::after{
+
+    content:"";
+
+    position:absolute;
+
+    left:0; bottom:0;
+
+    width:56px;
+
+    height:4px;
+
+    border-radius:4px;
+
+    background:#ff6b00;
+
+}
+
+.section-title.text-center::after{
+
+    left:50%;
+
+    transform:translateX(-50%);
+
+}
+
+
+.btn-outline-dark{
+
+    background:white;
+
+    border:1px solid #d1d5db;
+
+    color:#374151;
+
+    border-radius:12px;
+
+    padding:12px;
+
+    transition:.3s;
+
+}
+
+.btn-outline-dark:hover{
+
+    background:#2563eb;
+
+    color:white;
+
+    border-color:#2563eb;
+
+    transform:translateY(-5px);
+
+}
+
+
+.category-card{
+
+    width:170px;
+
+    height:170px;
+
+    background:white;
+
+    border-radius:20px;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+    cursor:pointer;
+
+    transition:.35s;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+
+}
+
+.category-card:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:0 20px 40px rgba(37,99,235,.18);
+
+}
+
+.category-card h5{
+
+    margin-top:15px;
+
+    color:#111827;
+
+}
+
+
+.car-card{
+
+    background:white;
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+    transition:.35s;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+
+    height:100%;
+
+}
+
+.car-card:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:0 20px 45px rgba(0,0,0,.15);
+
+}
+
+.car-card img{
+
+    width:100%;
+
+    height:220px;
+
+    object-fit:cover;
+
+    transition:.5s;
+
+}
+
+.car-card:hover img{
+
+    transform:scale(1.06);
+
+}
+
+.card-body{
+
+    padding:22px;
+
+}
+
+.car-name{
+
+    color:#111827;
+
+    font-size:24px;
+
+    font-weight:700;
+
+}
+
+.price{
+
+    color:#ff6b00;
+
+    font-size:30px;
+
+    font-weight:700;
+
+    margin:10px 0;
+
+}
+
+.card-body p{
+
+    color:#6b7280;
+
+    margin-bottom:8px;
+
+}
+
+
+.card-buttons{
+
+    display:flex;
+
+    gap:10px;
+
+    margin-top:20px;
+
+}
+
+.card-buttons .btn{
+
+    width:100%;
+
+}
+
+.btn-danger{
+
+    background:white;
+
+    color:#ef4444;
+
+    border:1px solid #ef4444;
+
+}
+
+.btn-danger:hover{
+
+    background:#ef4444;
+
+    color:white;
+
+}
+
+
+.display-4{
+
+    color:#2563eb;
+
+}
+
+
+.footer{
+
+    background:#0f172a;
+
+    margin-top:90px;
+
+    padding:70px 0 25px;
+
+}
+
+.footer-logo{
+
+    color:#ff6b00;
+
+    font-size:34px;
+
+    font-weight:700;
+
+}
+
+.footer p{
+
+    color:#cbd5e1;
+
+}
+
+.footer h5{
+
+    color:white;
+
+    margin-bottom:20px;
+
+}
+
+.footer a{
+
+    display:block;
+
+    color:#cbd5e1;
+
+    text-decoration:none;
+
+    margin-bottom:10px;
+
+    transition:.3s;
+
+}
+
+.footer a:hover{
+
+    color:white;
+
+}
+
+.social-icons{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:16px;
+
+    margin-top:20px;
+
+}
+
+.social-icons a{
+
+    width:48px;
+
+    height:48px;
+
+    border-radius:50%;
+
+    background:#1e293b;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    color:white;
+
+    font-size:18px;
+
+    transition:.35s;
+
+}
+
+.social-icons a:hover{
+
+    background:#2563eb;
+
+    transform:translateY(-5px);
+
+}
+
+.footer hr{
+
+    border-color:#334155;
+
+    margin:35px 0;
+
+}
+
+.copyright{
+
+    color:#94a3b8;
+
+    text-align:center;
+
+}
+
+
+::-webkit-scrollbar{
+
+    width:10px;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:#2563eb;
+
+    border-radius:20px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:#e5e7eb;
+
+}
+
+
+@media(max-width:992px){
+
+.hero{
+
+text-align:left;
+
+min-height:auto;
+
+padding:150px 20px 80px;
+
+background-position:70% 65%;
+
+}
+
+.hero h1{
+
+font-size:45px;
+
+}
+
+.hero p{
+
+max-width:100%;
+
+}
+
+}
+
+@media(max-width:768px){
+
+.hero{
+
+padding:130px 16px 60px;
+
+background:
+    linear-gradient(180deg, rgba(8,11,20,.85), rgba(8,11,20,.85)),
+    url('images/hero-car.png') center 60% / cover no-repeat;
+
+}
+
+.hero h1{
+
+font-size:34px;
+
+}
+
+.hero p{
+
+font-size:17px;
+
+}
+
+.hero-ctas .btn{
+
+padding:12px 22px;
+
+font-size:14px;
+
+}
+
+.section-title{
+
+font-size:30px;
+
+}
+
+.navbar-brand{
+
+font-size:28px;
+
+}
+
+.category-card{
+
+width:140px;
+
+height:140px;
+
+}
+
+}

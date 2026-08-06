@@ -1,0 +1,181 @@
+[
+    {
+        "id":1,
+        "name":"Mahindra XUV700 AX7L",
+        "brand":"Mahindra",
+        "category":"New",
+        "fuel":"Diesel",
+        "transmission":"Automatic",
+        "price":"₹24.74 Lakh",
+        "rating":"4.8",
+        "image":"images/xuv700.jpg"
+    },
+
+    {
+        "id":2,
+        "name":"Mahindra Scorpio N",
+        "brand":"Mahindra",
+        "category":"New",
+        "fuel":"Diesel",
+        "transmission":"Automatic",
+        "price":"₹18.99 Lakh",
+        "rating":"4.7",
+        "image":"images/scorpio.jpg"
+    },
+
+    {
+        "id":3,
+        "name":"Mahindra Thar Roxx",
+        "brand":"Mahindra",
+        "category":"New",
+        "fuel":"Diesel",
+        "transmission":"Manual",
+        "price":"₹17.49 Lakh",
+        "rating":"4.8",
+        "image":"images/thar.jpg"
+    },
+
+    {
+        "id":4,
+        "name":"Tata Harrier",
+        "brand":"Tata",
+        "category":"New",
+        "fuel":"Diesel",
+        "transmission":"Automatic",
+        "price":"₹18.50 Lakh",
+        "rating":"4.7",
+        "image":"images/harrier.jpg"
+    },
+
+    {
+        "id":5,
+        "name":"Tata Safari",
+        "brand":"Tata",
+        "category":"New",
+        "fuel":"Diesel",
+        "transmission":"Automatic",
+        "price":"₹19.99 Lakh",
+        "rating":"4.8",
+        "image":"images/safari.jpg"
+    },
+
+    {
+        "id":6,
+        "name":"Tata Nexon",
+        "brand":"Tata",
+        "category":"New",
+        "fuel":"Petrol",
+        "transmission":"Manual",
+        "price":"₹9.50 Lakh",
+        "rating":"4.6",
+        "image":"images/nexon.jpg"
+    },
+
+    {
+        "id":7,
+        "name":"Toyota Fortuner",
+        "brand":"Toyota",
+        "category":"New",
+        "fuel":"Diesel",
+        "transmission":"Automatic",
+        "price":"₹39.20 Lakh",
+        "rating":"4.9",
+        "image":"images/fortuner.jpg"
+    },
+
+    {
+        "id":8,
+        "name":"Toyota Innova Hycross",
+        "brand":"Toyota",
+        "category":"New",
+        "fuel":"Hybrid",
+        "transmission":"Automatic",
+        "price":"₹31.34 Lakh",
+        "rating":"4.8",
+        "image":"images/innova.jpg"
+    },
+
+    {
+        "id":9,
+        "name":"Hyundai Creta",
+        "brand":"Hyundai",
+        "category":"New",
+        "fuel":"Petrol",
+        "transmission":"Automatic",
+        "price":"₹13.50 Lakh",
+        "rating":"4.7",
+        "image":"images/creta.jpg"
+    },
+
+    {
+        "id":10,
+        "name":"Hyundai Venue",
+        "brand":"Hyundai",
+        "category":"New",
+        "fuel":"Petrol",
+        "transmission":"Manual",
+        "price":"₹8.50 Lakh",
+        "rating":"4.5",
+        "image":"images/venue.jpg"
+    },
+
+    {
+        "id":11,
+        "name":"Kia Seltos",
+        "brand":"Kia",
+        "category":"New",
+        "fuel":"Petrol",
+        "transmission":"Automatic",
+        "price":"₹12.90 Lakh",
+        "rating":"4.7",
+        "image":"images/seltos.jpg"
+    },
+
+    {
+        "id":12,
+        "name":"Kia Sonet",
+        "brand":"Kia",
+        "category":"New",
+        "fuel":"Petrol",
+        "transmission":"Manual",
+        "price":"₹8.00 Lakh",
+        "rating":"4.6",
+        "image":"images/sonet.jpg"
+    },
+
+    {
+        "id":13,
+        "name":"MG Hector",
+        "brand":"MG",
+        "category":"New",
+        "fuel":"Petrol",
+        "transmission":"Automatic",
+        "price":"₹15.00 Lakh",
+        "rating":"4.6",
+        "image":"images/hector.jpg"
+    },
+
+    {
+        "id":14,
+        "name":"BMW X1",
+        "brand":"BMW",
+        "category":"Luxury",
+        "fuel":"Petrol",
+        "transmission":"Automatic",
+        "price":"₹50.80 Lakh",
+        "rating":"4.9",
+        "image":"images/bmwx1.jpg"
+    },
+
+    {
+        "id":15,
+        "name":"Mercedes GLC",
+        "brand":"Mercedes",
+        "category":"Luxury",
+        "fuel":"Petrol",
+        "transmission":"Automatic",
+        "price":"₹76.80 Lakh",
+        "rating":"4.9",
+        "image":"images/glc.jpg"
+    }
+]
