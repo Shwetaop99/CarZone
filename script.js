@@ -1,7 +1,10 @@
-
+// ===========================
+// CarZone Script
+// ===========================
 
 let allCars = [];
 
+// Load cars from cars.json
 
 fetch(window.location.pathname.includes("/pages/")
     ? "../cars.json"
@@ -19,6 +22,10 @@ fetch(window.location.pathname.includes("/pages/")
 
 });
 
+
+// ===========================
+// Featured Cars
+// ===========================
 
 function showFeaturedCars(){
 
@@ -59,6 +66,11 @@ function showFeaturedCars(){
 }
 
 
+
+// ===========================
+// Latest Cars
+// ===========================
+
 function showLatestCars(){
 
     let latest = document.getElementById("latestCars");
@@ -77,11 +89,15 @@ function showLatestCars(){
 
 
 
+// ===========================
+// Card Design
+// ===========================
+
 function createCard(car){
 
 return `
 
-<div class="col-lg-3 col-md-6 mb-4">
+<div class="col-12 col-md-6 col-lg-3 mb-4">
 
 <div class="car-card">
 
@@ -159,6 +175,15 @@ onclick="addFavorite(${car.id})">
 }
 
 
+
+// ===========================
+// Search
+// ===========================
+
+// ===========================
+// Search + Brand Filter
+// ===========================
+
 const searchBox = document.getElementById("searchBox");
 const brandFilter = document.getElementById("brandFilter");
 
@@ -220,6 +245,11 @@ if(brandFilter){
 }
 
 
+
+// ===========================
+// Navbar: solid + blurred once you scroll past the hero
+// ===========================
+
 const navbarEl = document.querySelector(".navbar");
 
 function updateNavbarOnScroll(){
@@ -242,6 +272,10 @@ window.addEventListener("scroll", updateNavbarOnScroll);
 
 updateNavbarOnScroll();
 
+
+// ===========================
+// Scroll reveal animations
+// ===========================
 
 const revealEls = document.querySelectorAll(".reveal");
 
@@ -268,6 +302,10 @@ if(revealEls.length){
 }
 
 
+// ===========================
+// Brand pill filter (Popular Brands section)
+// ===========================
+
 function filterByBrand(brand){
 
     if(!searchBox) return;
@@ -286,6 +324,37 @@ function filterByBrand(brand){
 
 }
 
+
+// ===========================
+// Mobile menu: close after tapping a link
+// ===========================
+
+const navCollapseEl = document.getElementById("menu");
+
+if(navCollapseEl){
+
+    navCollapseEl.querySelectorAll(".nav-link").forEach(link=>{
+
+        link.addEventListener("click", ()=>{
+
+            if(navCollapseEl.classList.contains("show") && window.bootstrap){
+
+                const collapseInstance = bootstrap.Collapse.getOrCreateInstance(navCollapseEl);
+
+                collapseInstance.hide();
+
+            }
+
+        });
+
+    });
+
+}
+
+
+// ===========================
+// Favorites
+// ===========================
 
 function addFavorite(id){
 

@@ -1,7 +1,12 @@
-
+/* ===========================
+   GOOGLE FONT
+=========================== */
 
 @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
 
+/* ===========================
+   RESET
+=========================== */
 
 *{
     margin:0;
@@ -19,6 +24,9 @@ body{
     color:#1f2937;
 }
 
+/* ===========================
+   NAVBAR
+=========================== */
 
 .navbar{
     background:transparent !important;
@@ -73,7 +81,9 @@ body{
     width:100%;
 }
 
-
+/* ===========================
+   HERO
+=========================== */
 
 .hero{
 
@@ -287,7 +297,9 @@ transform:translateY(0);
 
 }
 
-
+/* ===========================
+   SEARCH (in hero)
+=========================== */
 
 .input-group{
 
@@ -365,7 +377,9 @@ transform:translateY(0);
 
 }
 
-
+/* ===========================
+   SCROLL REVEAL
+=========================== */
 
 .reveal{
 
@@ -385,6 +399,9 @@ transform:translateY(0);
 
 }
 
+/* ===========================
+   TITLES
+=========================== */
 
 .section-title{
 
@@ -426,6 +443,9 @@ transform:translateY(0);
 
 }
 
+/* ===========================
+   BRANDS
+=========================== */
 
 .btn-outline-dark{
 
@@ -455,6 +475,9 @@ transform:translateY(0);
 
 }
 
+/* ===========================
+   CATEGORY CARD
+=========================== */
 
 .category-card{
 
@@ -498,6 +521,9 @@ transform:translateY(0);
 
 }
 
+/* ===========================
+   CAR CARD
+=========================== */
 
 .car-card{
 
@@ -577,6 +603,9 @@ transform:translateY(0);
 
 }
 
+/* ===========================
+   BUTTONS
+=========================== */
 
 .card-buttons{
 
@@ -612,6 +641,9 @@ transform:translateY(0);
 
 }
 
+/* ===========================
+   WHY US
+=========================== */
 
 .display-4{
 
@@ -619,6 +651,9 @@ transform:translateY(0);
 
 }
 
+/* ===========================
+   FOOTER
+=========================== */
 
 .footer{
 
@@ -678,6 +713,8 @@ transform:translateY(0);
 
     display:flex;
 
+    flex-wrap:wrap;
+
     justify-content:center;
 
     gap:16px;
@@ -734,6 +771,9 @@ transform:translateY(0);
 
 }
 
+/* ===========================
+   SCROLLBAR
+=========================== */
 
 ::-webkit-scrollbar{
 
@@ -755,6 +795,43 @@ transform:translateY(0);
 
 }
 
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+@media(max-width:991.98px){
+
+.navbar-collapse{
+
+background:rgba(15,23,42,.97);
+
+backdrop-filter:blur(10px);
+
+margin-top:14px;
+
+padding:16px 18px;
+
+border-radius:14px;
+
+box-shadow:0 15px 35px rgba(0,0,0,.3);
+
+}
+
+.nav-link{
+
+margin:2px 0;
+
+padding:8px 4px !important;
+
+}
+
+.nav-link::after{
+
+display:none;
+
+}
+
+}
 
 @media(max-width:992px){
 
@@ -833,6 +910,96 @@ font-size:28px;
 width:140px;
 
 height:140px;
+
+}
+
+.footer{
+
+text-align:center;
+
+}
+
+.social-icons{
+
+flex-wrap:wrap;
+
+}
+
+}
+
+@media(max-width:480px){
+
+.hero h1{
+
+font-size:28px;
+
+}
+
+.hero p{
+
+font-size:15px;
+
+}
+
+.hero-eyebrow{
+
+font-size:11px;
+
+}
+
+.hero-ctas{
+
+flex-direction:column;
+
+}
+
+.hero-ctas .btn{
+
+width:100%;
+
+text-align:center;
+
+}
+
+.input-group{
+
+flex-direction:column;
+
+border-radius:14px;
+
+}
+
+.form-control{
+
+border-radius:14px 14px 0 0 !important;
+
+}
+
+.btn-warning{
+
+width:100%;
+
+padding:14px !important;
+
+border-radius:0 0 14px 14px !important;
+
+}
+
+.section-title{
+
+font-size:26px;
+
+}
+
+.car-name{
+
+font-size:20px;
+
+}
+
+.price{
+
+font-size:24px;
 
 }
 
